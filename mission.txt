@@ -1,5 +1,5 @@
 Mission Name: Operation Quiet Room
-Status: Started
-Leader: Unknown
-Location: Training Base
+Status: Finished
+Leader: Liad
+Location: Mars
 Priority: High
