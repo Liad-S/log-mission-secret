@@ -1,5 +1,5 @@
 Mission Name: Operation Quiet Room
-Status: Finished
+Status: Blocked - waiting for equipment
 Leader: Liad
 Location: Mars
 Priority: High
