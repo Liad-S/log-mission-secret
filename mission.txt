@@ -1,5 +1,5 @@
 Mission Name: Operation Quiet Room
-Status: Finished
+Status: Completed by David
 Leader: Liad
 Location: Mars
 Priority: High
